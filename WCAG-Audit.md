@@ -6,7 +6,7 @@ Nike heeft een score van 88 op toegankelijkheid met Lighthouse.
 
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/bdad572d-e4f7-4c7f-b172-38f2a6928d0f)
 
-Lighthouse fouten:
+### Lighthouse fouten:
 
 **[role]-elementen zijn niet opgenomen in het vereiste bovenliggende element**
 Sommige onderliggende ARIA-rollen moeten opgenomen zijn in specifieke bovenliggende rollen om de beoogde toegankelijkheidsfuncties op de juiste manier uit te voeren.
@@ -38,7 +38,8 @@ Video's met ondertiteling bieden doven en slechthorenden betere toegang tot de b
 
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/671995cc-1496-4207-9f53-94fdd288b847)
 
-Lighthouse geslaagde controles:
+### Lighthouse geslaagde controles:
+
 * [aria-*]-kenmerken komen overeen met hun rollen
 * [aria-hidden="true"] is niet aanwezig in het document <body>
 * [role]-elementen bevatten alle vereiste [aria-*]-kenmerken
