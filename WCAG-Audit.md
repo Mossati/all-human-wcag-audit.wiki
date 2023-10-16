@@ -3,32 +3,39 @@ Ik heb voor deze opdracht de website van [Nike](https://www.nike.com/nl/en/?cp=6
 
 ## Lighthouse Test
 Nike heeft een score van 88 op toegankelijkheid met Lighthouse.
+
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/bdad572d-e4f7-4c7f-b172-38f2a6928d0f)
 
 Lighthouse fouten:
 
 **[role]-elementen zijn niet opgenomen in het vereiste bovenliggende element**
 Sommige onderliggende ARIA-rollen moeten opgenomen zijn in specifieke bovenliggende rollen om de beoogde toegankelijkheidsfuncties op de juiste manier uit te voeren.
+
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/419cd844-9240-4b83-9540-fa934ef34aae)
 
 **button-, link- en menuitem-elementen hebben geen toegankelijke namen**
 Als een element geen toegankelijke naam heeft, kondigen schermlezers dit aan met een generieke naam, waardoor het veld onbruikbaar wordt voor gebruikers die afhankelijk zijn van schermlezers.
+
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/fe6dc9d7-47ac-4835-ac9f-3ead0fdc6e7e)
 
 **[aria-hidden="true"]-elementen bevatten focusbare onderliggende elementen**
 Focusbare onderliggende elementen in een [aria-hidden="true"]-element voorkomen dat die interactieve elementen beschikbaar zijn voor gebruikers van ondersteunende technologieën, zoals schermlezers.
+
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/3ca80b02-9ec0-4eb5-af39-6287418817e7)
 
 **Links hebben geen herkenbare naam**
 Met linktekst (en alternatieve tekst voor afbeeldingen, indien gebruikt als links) die herkenbaar, uniek en focusbaar is, verbeter je de navigatiefunctionaliteit voor gebruikers van een schermlezer.
+
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/1bffd00c-28e9-4972-b881-10b9aa16c599)
 
 **Kopelementen worden niet weergegeven in aflopende volgorde**
 Goed geordende koppen die geen niveaus overslaan, laten de semantische structuur van de pagina zien. Dit maakt navigeren op de pagina makkelijker en de pagina kan beter worden geïnterpreteerd door ondersteunende technologieën.
+
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/4ac6124c-59d2-47ae-88eb-5c26ae881781)
 
 **<video>-elementen bevatten een <track>-element met [kind="captions"]**
 Video's met ondertiteling bieden doven en slechthorenden betere toegang tot de bijbehorende informatie.
+
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/671995cc-1496-4207-9f53-94fdd288b847)
 
 Lighthouse geslaagde controles:
