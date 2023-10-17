@@ -75,16 +75,24 @@ Video's met ondertiteling bieden doven en slechthorenden betere toegang tot de b
 * HTML5 landmark elements are used to improve navigation
 
 **Keyboard**
+
 Het tabben door de website werkt prima, hij selecteerd alle elementen waarop je kan klikken en gaat in logische volgorde
 naar beneden.
 
 **Screenreader**
 
+* Elke image heeft een alt tekst.
+* Alle controls hebben aria labels
+* De aria labels kloppen en hebben de juiste rol
+* De volgorde van de elementen is ook juist
+
 **Interactive Elements**
+
 De buttons worden duidelijk aangegeven waardoor je weet op wat je kan klikken, maar je hebt ook lijsten van producten waarop je kan
 klikken maar dat wordt niet heel erg duidelijk uitgebeeld.
 
 **Headings and landmarks**
+
 De website maakt geen gebruik van "main", "article" of "section" alles is gemaakt met "div" wat de code
 niet zo overzichtelijk maakt.
 De kop teksten zijn wel goed aangegeven.
