@@ -109,11 +109,13 @@ witte achtergrond gebruiken met zwarte tekst kleur wat zorgt voor een duidelijk 
 De zwarte tekst slaagd voor alle levels.
 De grijze tekst heeft een resultaat van 3.8 wat zorgt voor een niet zo duidelijk contrast.
 het slaagd alleen voor grote tekst in level AA minimum en voor de UI in level AA non-text contrast.
+
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/c9077e1e-a18e-42d6-88af-a609d147d2c8)
 
 Voor afbeeldingen met tekst erop is de contrast ook duidelijk want de afbeeldingen zijn wat donkerder en de
 tekst is wit wat zorgt voor een goed contrast.
 De contrast heeft een gemiddelde score van 8.9 voor de afbeeldingen wat slaagd voor alle levels.
-![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/953db3dd-d964-4152-9fea-80cbb1cd9557)
+
+![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/96af4599-7699-426e-afc9-5ed5797b6db7)
 
 
