@@ -104,18 +104,30 @@ niet zo overzichtelijk maakt.
 De kop teksten zijn wel goed aangegeven.
 
 ## Kleur contrast
+### Check the contrast for all large-sized text.
 De kleur contrast bij Nike heeft als resultaat 18.9 voor de headers omdat ze een
 witte achtergrond gebruiken met zwarte tekst kleur wat zorgt voor een duidelijk contrast.
 De zwarte tekst slaagd voor alle levels.
+
+### Check the contrast for all normal-sized text.
 De grijze tekst heeft een resultaat van 3.8 wat zorgt voor een niet zo duidelijk contrast.
 het slaagd alleen voor grote tekst in level AA minimum en voor de UI in level AA non-text contrast.
+Maar ze gebruiken ook zwarte kleur voor normale tekst wat weer wel een goed contrast heeft.
 
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/c9077e1e-a18e-42d6-88af-a609d147d2c8)
 
+### Check the contrast for all icons.
+De icons van Nike zijn zwart met een witte achtergrond waardoor ze ook een score hebben van 18.9
+
+### Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.)
+Nike gebruikt geen borders voor de input elementen.
+
+### Check text that overlaps images or video.
 Voor afbeeldingen met tekst erop is de contrast ook duidelijk want de afbeeldingen zijn wat donkerder en de
 tekst is wit wat zorgt voor een goed contrast.
 De contrast heeft een gemiddelde score van 8.9 voor de afbeeldingen wat slaagd voor alle levels.
 
 ![image](https://github.com/Mossati/all-human-wcag-audit/assets/47789542/96af4599-7699-426e-afc9-5ed5797b6db7)
 
-
+### Check custom ::selection colors.
+Nike gebruikt de standaard blauwe selection kleur wat een duidelijk contrast heeft.
